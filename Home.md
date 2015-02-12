@@ -4,7 +4,8 @@ Welcome to the docker-dokku wiki!
 
 On MacOS X
 
-1. Download and Install Vagrant
+1. Download and Install Vagrant 
+    Option A (Vagrant)
     1. a. Create a new folder << vagrant folder >> (such as `ubuntu-docker`)
     2. `cd << vagrant folder >>`
     3. `vagrant init ubuntu/trusty64`
@@ -13,6 +14,8 @@ On MacOS X
     6. change line `config.vm.network "private_network", ip: "<< ip address >>"`
     7. `vagrant up`
 
+    Option B (EC2)
+    1. Or, host of your choice
 
 2. Install Docker and Dokku 
     1. `vagrant ssh`
@@ -23,7 +26,7 @@ On MacOS X
     5. `sudo apt-get install daemontools`
     6. `sudo apt-get install build-essential`
     7. `sudo apt-get install libtool`
-    8. Increase swap space: http://stackoverflow.com/a/22247782/1022903
+    8. Increase swap space: http://stackoverflow.com/a/22247782/1022903 (for non-Vagrant usage)
 
 
 3. Config host machine
