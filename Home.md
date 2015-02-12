@@ -16,8 +16,8 @@ On MacOS X
 
 2. Install Docker and Dokku 
     1. `vagrant ssh`
-    2. `apt-get update`
-    3. `apt-get install docker`
+    2. `sudo apt-get update`
+    3. `sudo apt-get install docker`
     4. Install dokku: (needed to run it twice last time, maybe a transient problem)
         * wget -qO- https://raw.github.com/progrium/dokku/v0.3.12/bootstrap.sh | sudo DOKKU_TAG=v0.3.12 bash
     5. `sudo apt-get install daemontools`
