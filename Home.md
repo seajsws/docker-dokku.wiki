@@ -39,7 +39,7 @@ On MacOS X
     1. Exit vagrant ssh shell
     2. Edit `/etc/hosts` to add line:
         * << ip address >>   dokku.me
-    3. `cat ~/.ssh/id_rsa.pub | ssh dokku.me "sudo sshcommand acl-add dokku $USER"`
+    3. `cat ~/.ssh/id_rsa.pub | vagrant ssh dokku.me "sudo sshcommand acl-add dokku $USER"`
         * (reference: https://github.com/progrium/dokku/blob/master/docs/installation.md)
 
 
