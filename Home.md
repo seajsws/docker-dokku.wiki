@@ -21,18 +21,18 @@ On MacOS X
     1. `vagrant ssh`
     2. `sudo apt-get update`
     3. `sudo apt-get install docker`
-    4. Install dokku: (needed to run it twice last time, maybe a transient problem)
+    4. `sudo apt-get install daemontools`
+    5. `sudo apt-get install build-essential`
+    6. `sudo apt-get install libtool`
+    7. Install dokku: (needed to run it twice last time, maybe a transient problem)
         * wget -qO- https://raw.github.com/progrium/dokku/v0.3.12/bootstrap.sh | sudo DOKKU_TAG=v0.3.12 bash
-    5. `sudo apt-get install daemontools`
-    6. `sudo apt-get install build-essential`
-    7. `sudo apt-get install libtool`
-    8. Increase swap space: http://stackoverflow.com/a/22247782/1022903 (for non-Vagrant usage)
-    9. Update build-step
+    8. Update build-step
         * git clone https://github.com/progrium/buildstep.git
         * cd buildstep
         * git pull origin master
         * sudo make build
         * (reference: http://progrium.viewdocs.io/dokku/upgrading)
+    9. Increase swap space: http://stackoverflow.com/a/22247782/1022903 (for non-Vagrant usage)
 
 
 3. Config host machine
