@@ -27,20 +27,20 @@ On MacOS X
     6. `sudo apt-get install build-essential`
     7. `sudo apt-get install libtool`
     8. Increase swap space: http://stackoverflow.com/a/22247782/1022903 (for non-Vagrant usage)
-
-
-3. Config host machine
-    7. Exit vagrant ssh shell
-    8. Edit `/etc/hosts` to add line:
-        * << ip address >>   dokku.me
-    9. `cat ~/.ssh/id_rsa.pub | ssh dokku.me "sudo sshcommand acl-add dokku $USER"`
-        * (reference: https://github.com/progrium/dokku/blob/master/docs/installation.md)
-    10. Update build-step
+    9. Update build-step
         * git clone https://github.com/progrium/buildstep.git
         * cd buildstep
         * git pull origin master
         * sudo make build
         * (reference: http://progrium.viewdocs.io/dokku/upgrading)
+
+
+3. Config host machine
+    1. Exit vagrant ssh shell
+    2. Edit `/etc/hosts` to add line:
+        * << ip address >>   dokku.me
+    3. `cat ~/.ssh/id_rsa.pub | ssh dokku.me "sudo sshcommand acl-add dokku $USER"`
+        * (reference: https://github.com/progrium/dokku/blob/master/docs/installation.md)
 
 
 4. Create a project and push
