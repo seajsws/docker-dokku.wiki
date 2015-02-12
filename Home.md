@@ -23,8 +23,7 @@ On MacOS X
     5. `sudo apt-get install daemontools`
     6. `sudo apt-get install build-essential`
     7. `sudo apt-get install libtool`
-    8. `sudo apt-get install g++` (does it included in libtool already?)
-    9. Increase swap space: http://stackoverflow.com/a/22247782/1022903
+    8. Increase swap space: http://stackoverflow.com/a/22247782/1022903
 
 
 3. Config host machine
